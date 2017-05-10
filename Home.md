@@ -15,7 +15,7 @@
 
 #Сборка:
 `
-> make\\
+> make  
 > source /path/to/ros/setup.bash\\
 > ./main roslaunch <name_of_package> example.launch
 `
