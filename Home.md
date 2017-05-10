@@ -13,10 +13,10 @@
 
 ###В качестве тестового примера приложен файл _example.launch_, создающий несколько дочерних процессов. Необходимо создать какой-либо пакет и добавить туда _example.launch_.
 
-Сборка:
+#Сборка:
 `
-> make
-> source /path/to/ros/setup.bash
+> make\\
+> source /path/to/ros/setup.bash\\
 > ./main roslaunch <name_of_package> example.launch
 `
 
