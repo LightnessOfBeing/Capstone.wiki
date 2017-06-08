@@ -28,12 +28,12 @@
 2. Откройте другой терминал, сделайте source /path/to/ros/setup.bash , и запустите программу-тестировщик.
 
 То есть:
->source /path/to/ros/setup.bash
+>source /path/to/ros/setup.bash  
 >make  
 >make main_test  
 >./main  
 > #открыть другой терминал, далее работаем в нем  
->source /path/to/ros/setup.bash
+>source /path/to/ros/setup.bash  
 >./main_test  
 
 
